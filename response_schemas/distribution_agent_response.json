@@ -1,0 +1,42 @@
+{
+  "agent_name": "Distribution Agent",
+  "agent_id": "699ee9bb265fe97f46dd32a2",
+  "description": "Sends the approved digest summary via Microsoft Teams channel message and Gmail email to configured recipients",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "distribution_status": "string",
+    "teams_delivery": {
+      "channel": "string",
+      "status": "string",
+      "message_id": "string"
+    },
+    "email_delivery": [
+      {
+        "recipient": "string",
+        "status": "string",
+        "message_id": "string"
+      }
+    ],
+    "digest_date": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "distribution_status": "sample string",
+    "teams_delivery": {
+      "channel": "sample string",
+      "status": "sample string",
+      "message_id": "sample string"
+    },
+    "email_delivery": [
+      {
+        "recipient": "sample string",
+        "status": "sample string",
+        "message_id": "sample string"
+      }
+    ],
+    "digest_date": "sample string",
+    "summary": "sample string"
+  }
+}

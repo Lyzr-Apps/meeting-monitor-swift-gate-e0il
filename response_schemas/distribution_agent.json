@@ -1,0 +1,23 @@
+{
+  "agent_name": "Distribution Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "distribution_status": "string",
+    "teams_delivery": {
+      "channel": "string",
+      "status": "string",
+      "message_id": "string"
+    },
+    "email_delivery": [
+      {
+        "recipient": "string",
+        "status": "string",
+        "message_id": "string"
+      }
+    ],
+    "digest_date": "string",
+    "summary": "string"
+  }
+}

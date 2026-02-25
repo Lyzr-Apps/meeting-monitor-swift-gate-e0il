@@ -1,0 +1,24 @@
+{
+  "agent_name": "Calendar Data Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "events": [
+      {
+        "title": "string",
+        "start_time": "string",
+        "end_time": "string",
+        "attendees": ["string"],
+        "description": "string",
+        "meeting_type": "string",
+        "location": "string",
+        "agenda_items": ["string"]
+      }
+    ],
+    "calendar_name": "string",
+    "date_range": "string",
+    "total_events": "number",
+    "status": "string"
+  }
+}

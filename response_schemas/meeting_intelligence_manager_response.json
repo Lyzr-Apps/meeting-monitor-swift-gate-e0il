@@ -1,0 +1,108 @@
+{
+  "agent_name": "Meeting Intelligence Manager",
+  "agent_id": "699ee9a673ca8c4bf2878916",
+  "description": "Coordinates fetching meeting data from Teams and Calendar, then orchestrates summary generation. Routes to appropriate sub-agents and aggregates final digest.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "digest_date": "string",
+    "summary": "string",
+    "action_items": [
+      {
+        "item": "string",
+        "owner": "string",
+        "deadline": "string",
+        "source_meeting": "string",
+        "priority": "string"
+      }
+    ],
+    "technical_decisions": [
+      {
+        "decision": "string",
+        "context": "string",
+        "rationale": "string",
+        "impact_area": "string"
+      }
+    ],
+    "code_review_notes": [
+      {
+        "file_or_pr": "string",
+        "reviewer": "string",
+        "comment": "string",
+        "status": "string"
+      }
+    ],
+    "shared_resources": [
+      {
+        "url": "string",
+        "description": "string",
+        "shared_by": "string",
+        "relevance": "string"
+      }
+    ],
+    "sprint_updates": [
+      {
+        "update_type": "string",
+        "description": "string",
+        "related_item": "string"
+      }
+    ],
+    "meetings_processed": "number",
+    "data_sources_used": [
+      "string"
+    ],
+    "generation_timestamp": "string",
+    "status": "string"
+  },
+  "example_response": {
+    "digest_date": "sample string",
+    "summary": "sample string",
+    "action_items": [
+      {
+        "item": "sample string",
+        "owner": "sample string",
+        "deadline": "sample string",
+        "source_meeting": "sample string",
+        "priority": "sample string"
+      }
+    ],
+    "technical_decisions": [
+      {
+        "decision": "sample string",
+        "context": "sample string",
+        "rationale": "sample string",
+        "impact_area": "sample string"
+      }
+    ],
+    "code_review_notes": [
+      {
+        "file_or_pr": "sample string",
+        "reviewer": "sample string",
+        "comment": "sample string",
+        "status": "sample string"
+      }
+    ],
+    "shared_resources": [
+      {
+        "url": "sample string",
+        "description": "sample string",
+        "shared_by": "sample string",
+        "relevance": "sample string"
+      }
+    ],
+    "sprint_updates": [
+      {
+        "update_type": "sample string",
+        "description": "sample string",
+        "related_item": "sample string"
+      }
+    ],
+    "meetings_processed": 0,
+    "data_sources_used": [
+      "sample string"
+    ],
+    "generation_timestamp": "sample string",
+    "status": "sample string"
+  }
+}

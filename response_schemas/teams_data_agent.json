@@ -1,0 +1,32 @@
+{
+  "agent_name": "Teams Data Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "channels_data": [
+      {
+        "channel_name": "string",
+        "team_name": "string",
+        "messages": [
+          {
+            "sender": "string",
+            "timestamp": "string",
+            "content": "string",
+            "has_meeting_reference": "boolean"
+          }
+        ]
+      }
+    ],
+    "meeting_references": [
+      {
+        "meeting_title": "string",
+        "mentioned_in_channel": "string",
+        "key_points": ["string"]
+      }
+    ],
+    "extracted_topics": ["string"],
+    "data_period": "string",
+    "status": "string"
+  }
+}

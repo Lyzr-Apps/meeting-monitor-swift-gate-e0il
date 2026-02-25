@@ -1,0 +1,36 @@
+{
+  "agents": {
+    "teams_data_agent": {
+      "agent_id": "699ee98f8c35cfd5b5590ddb",
+      "name": "Teams Data Agent",
+      "type": "sub-agent"
+    },
+    "calendar_data_agent": {
+      "agent_id": "699ee99028faeef293503a03",
+      "name": "Calendar Data Agent",
+      "type": "sub-agent"
+    },
+    "summary_generator_agent": {
+      "agent_id": "699ee9904aaf7365c1a3d830",
+      "name": "Summary Generator Agent",
+      "type": "sub-agent"
+    },
+    "meeting_intelligence_manager": {
+      "agent_id": "699ee9a673ca8c4bf2878916",
+      "name": "Meeting Intelligence Manager",
+      "type": "manager"
+    },
+    "distribution_agent": {
+      "agent_id": "699ee9bb265fe97f46dd32a2",
+      "name": "Distribution Agent",
+      "type": "independent"
+    }
+  },
+  "schedule": {
+    "schedule_id": "699ee9bb399dfadeac397ace",
+    "agent_id": "699ee9a673ca8c4bf2878916",
+    "cron_expression": "0 17 * * *",
+    "timezone": "America/New_York",
+    "is_active": false
+  }
+}
